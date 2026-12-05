@@ -19,7 +19,8 @@ Mi participación individual, respaldada por los scripts y el historial de commi
 
 **Tecnologías:** R, `rvest`, `tidyverse`, `dplyr`, `stargazer` y `xtable`.
 
-El proyecto fue desarrollado conjuntamente con Catalina Durán, Héctor Segura, Santiago Herrera y José González.
+El proyecto fue desarrollado conjuntamente con Catalina Durán (@catalinad18), Héctor
+Segura (@HectorSegura), y Santiago Herrera (@s-herrerag).
 
 ## Repositorio original
 
