@@ -1,34 +1,30 @@
-# Big Data y Machine Learning: Problem Set 1
+# Análisis de ingresos laborales con datos de la GEIH 2018
 
-En este repositorio se encuentran múltiples ejercicios de regresión lineal para entender la distribución del ingreso por edad y sexo en Bogotá, Colombia. El repositorio fue construido conjuntamente por Catalina Durán (@catalinad18), José González (@JoseDGonzalezR), Héctor Segura (@HectorSegura) y Santiago Herrera (@s-herrerag). 
+Proyecto colaborativo desarrollado en el curso **Big Data y Machine Learning para Economía Aplicada**, de la Universidad de los Andes (**2023**).
 
-## Descripción de archivos
+El ejercicio utiliza información de la Gran Encuesta Integrada de Hogares (**GEIH**) de **2018** para estudiar características socioeconómicas y laborales de la población de Bogotá mediante herramientas de extracción, preparación y análisis de datos.
 
-### scripts
+## Estructura del repositorio
 
-- Cada punto del problem set está en un archivo específico (ej. punto3.R contiene todo el código del punto 2).
-- En el archivo ```completo.R``` se encuentra todo el código empleado, en un único archivo. Resulta de unir todos los scripts de cada punto.
+```text bdml_problem_set_1/ ├── scripts/       Código de extracción, limpieza y análisis ├── stores/        Bases de datos utilizadas en el ejercicio ├── report/        Informe y documentación del proyecto └── outputs/       Tablas y resultados generados ```
 
-### stores
+## Mi contribución
 
-En _stores_ se encuentran las bases de datos utilizadas en el ejercicio. 
+Mi participación individual, respaldada por los scripts y el historial de commits, incluyó:
 
-- ```geih.csv``` contiene la base de datos completa que fue extraída mediante _web scraping_ de [este sitio]([https://pages.github.com/](https://ignaciomsarmiento.github.io/GEIH2018_sample/index.html)https://ignaciomsarmiento.github.io/GEIH2018_sample/index.html).
-- ```BaseFinal.csv```contiene la información limpia que fue utilizada para estimar todos los modelos en el taller. La creación de esta se realizó en ```punto2.R```.
+- Desarrollo de un script de web scraping en R (`rvest`) para extraer tablas de diez páginas **HTML** con información de la **GEIH** **2018** y consolidarlas en una base de datos.
+- Limpieza y preparación de datos: filtrado de observaciones, tratamiento de valores extremos mediante el percentil 99 y selección de variables.
+- Análisis exploratorio de la variable de ingreso laboral por hora.
+- Elaboración de una tabla de valores faltantes y estadísticas descriptivas de la base analítica.
 
-### Problem_Set_1
+**Tecnologías:** R, `rvest`, `tidyverse`, `dplyr`, `stargazer` y `xtable`.
 
-Archivo .pdf con el enunciado del Problem Set 1.
+El proyecto fue desarrollado conjuntamente con Catalina Durán, Héctor Segura, Santiago Herrera y José González.
 
-### Segura_González_Herrera_Durán_Taller1
+## Repositorio original
 
-Archivo .pdf con el documento final del problem set. 
+Este repositorio es un fork del proyecto colaborativo original:
 
-### views
+[**BDML** Problem Set 1 – repositorio original](https://github.com/s-herrerag/bdml_problem_set_1)
 
-Tablas y gráficas empleadas en el documento final.
-
-
-
-
-
+El trabajo fue desarrollado en equipo en el marco del curso. Las contribuciones descritas en esta sección corresponden a mi participación individual; el informe y los resultados generales reflejan el trabajo conjunto de sus integrantes.
