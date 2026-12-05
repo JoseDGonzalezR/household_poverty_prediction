@@ -16,7 +16,11 @@ En _stores_ se encuentran las bases de datos utilizadas en el ejercicio.
 - ```geih.csv``` contiene la base de datos completa que fue extraída mediante _web scraping_ de [este sitio]([https://pages.github.com/](https://ignaciomsarmiento.github.io/GEIH2018_sample/index.html)https://ignaciomsarmiento.github.io/GEIH2018_sample/index.html).
 - ```BaseFinal.csv```contiene la información limpia que fue utilizada para estimar todos los modelos en el taller. La creación de esta se realizó en ```punto2.R```.
 
-### document
+### Problem_Set_1
+
+Archivo .pdf con el enunciado del Problem Set 1.
+
+### Segura_González_Herrera_Durán_Taller1
 
 Archivo .pdf con el documento final del problem set. 
 
